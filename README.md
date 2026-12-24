@@ -1,5 +1,7 @@
 # tianlong · 个人主页
 
+**在线访问：** [https://zhaotianlong79-art.github.io/](https://zhaotianlong79-art.github.io/)
+
 一个极简、高级、完全响应式的个人主页。**纯前端、零构建依赖**，所有内容由顶部一份中心化配置驱动。
 
 > 技术栈：React 18 + Tailwind CSS + Lucide 图标（均通过 CDN 引入），动效采用流畅的 CSS Transition + IntersectionObserver 滚动揭示。
@@ -46,7 +48,7 @@ python3 -m http.server 8000
 
 ## 🌐 部署到 GitHub Pages（免费上线）
 
-1. 在 GitHub 新建一个仓库，例如 `tianlong.github.io`（用此命名可直接通过 `https://tianlong.github.io` 访问）或任意名字如 `homepage`。
+1. 使用个人主页仓库 [zhaotianlong79-art.github.io](https://github.com/zhaotianlong79-art/zhaotianlong79-art.github.io)。
 2. 把本项目推送上去：
 
    ```bash
@@ -54,16 +56,14 @@ python3 -m http.server 8000
    git add .
    git commit -m "feat: personal homepage"
    git branch -M main
-   git remote add origin https://github.com/tianlong/<仓库名>.git
+   git remote add origin https://github.com/zhaotianlong79-art/zhaotianlong79-art.github.io.git
    git push -u origin main
    ```
 
 3. 打开仓库 **Settings → Pages**：
    - **Source** 选择 `Deploy from a branch`
    - **Branch** 选择 `main`、目录选 `/ (root)`，保存。
-4. 等待约 1 分钟，访问：
-   - 若仓库名为 `tianlong.github.io` → `https://tianlong.github.io`
-   - 否则 → `https://tianlong.github.io/<仓库名>/`
+4. 部署完成后访问：[https://zhaotianlong79-art.github.io/](https://zhaotianlong79-art.github.io/)。
 
 完成！之后每次 `git push` 都会自动更新线上页面。
 
