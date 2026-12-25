@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>zhaotianlong · Personal</title>
-  <meta name="description" content="zhaotianlong 的个人主页" />
+  <title>zhaotianlong · 求职简历 / Resume</title>
+  <meta name="description" content="zhaotianlong 的双方向求职简历：智能网联汽车数据处理、AI 应用开发与全栈工程。" />
 
   <!-- Tailwind CSS (CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -165,72 +165,386 @@
 
       experiences: [],
 
-      projects: [
-        {
-          name: "claude-dev-spec",
-          repo: "https://github.com/zhaotianlong79-art/claude-dev-spec",
-          tech: ["Python", "Agent", "Specification"],
-          desc: {
-            zh: "一套可直接套用到任何项目的 Claude 协作开发规范，包含文档、实现、测试、验证等完整流程。",
-            en: "A comprehensive Claude collaboration development specification applicable to any project, covering documentation, implementation, testing, and validation.",
+      directions: {
+        "vehicle": {
+          "label": {
+            "zh": "智能车联网 / 智能驾驶",
+            "en": "Intelligent Vehicles & Connectivity"
           },
-          stars: 0,
-        },
-        {
-          name: "ruby-ai-cli-starter",
-          repo: "https://github.com/zhaotianlong79-art/ruby-ai-cli-starter",
-          tech: ["Ruby", "AI", "CLI"],
-          desc: {
-            zh: "用 Ruby 做 AI 命令行工具的最小起点：支持流式输出、工具调用和用量统计。",
-            en: "Minimal starter for building AI CLI tools with Ruby: streaming output, tool calling, and usage statistics.",
+          "title": {
+            "zh": "智能网联汽车 · 数据处理 / 工具开发",
+            "en": "Intelligent Vehicles · Data Processing & Tooling"
           },
-          stars: 0,
-        },
-        {
-          name: "tianlong-code",
-          repo: "https://github.com/zhaotianlong79-art/tianlong-code",
-          tech: ["Go", "Agent", "CLI"],
-          desc: {
-            zh: "一个轻量级的 Code Agent，用 Go 实现的精简编码智能体。",
-            en: "A lightweight code agent — a streamlined coding agent built in Go.",
+          "bio": {
+            "zh": "面向智能网联汽车、智能驾驶数据运营及工具开发，关注多源数据标准化、质量校验、可追溯检索与脚本自动化。具备汽车领域知识加工、视频处理及容器化知识库的个人项目实践。",
+            "en": "Targeting connected-vehicle and intelligent-driving data processing and tooling, with personal projects in data standardization, quality checks, traceable retrieval, automation, automotive knowledge processing and video pipelines."
           },
-          stars: 0,
+          "skills": [
+            {
+              "title": {
+                "zh": "编程与数据处理",
+                "en": "Programming & Data Processing"
+              },
+              "tech": [
+                "Python",
+                "SQL / SQLite",
+                "JSON",
+                "YAML",
+                "Docling"
+              ],
+              "desc": {
+                "zh": "多格式数据解析、结构化输出、规则加工及来源追溯。",
+                "en": "Multi-format parsing, structured output, rule-based processing and provenance."
+              }
+            },
+            {
+              "title": {
+                "zh": "质量与工程化",
+                "en": "Quality & Engineering"
+              },
+              "tech": [
+                "pytest",
+                "Git",
+                "Python CLI",
+                "FFmpeg"
+              ],
+              "desc": {
+                "zh": "开发可复现的数据流水线、质量校验、回归检查、视频帧与时间戳处理。",
+                "en": "Reproducible pipelines, quality checks, regression verification, video frames and timestamps."
+              }
+            },
+            {
+              "title": {
+                "zh": "数据服务与检索",
+                "en": "Data Services & Retrieval"
+              },
+              "tech": [
+                "FastAPI",
+                "Docker Compose",
+                "Elasticsearch",
+                "BM25",
+                "BGE",
+                "RRF"
+              ],
+              "desc": {
+                "zh": "在个人项目中整合文档索引、检索、带引用问答与服务部署。",
+                "en": "Personal projects integrating indexing, retrieval, cited Q&A and service deployment."
+              }
+            }
+          ],
+          "targets": [
+            {
+              "title": {
+                "zh": "智能驾驶数据闭环",
+                "en": "Intelligent-Driving Data Loop"
+              },
+              "tech": [
+                "图像 / 视频",
+                "LiDAR 点云",
+                "数据清洗",
+                "时空对齐",
+                "CVAT / ISAT",
+                "数据质检"
+              ],
+              "desc": {
+                "zh": "目标岗位关键词：传感器数据预处理、抽帧、标注验收、难例筛选与数据质量。",
+                "en": "Target-role keywords: sensor preprocessing, frame extraction, annotation acceptance, hard-case mining and data quality."
+              }
+            },
+            {
+              "title": {
+                "zh": "车联网数据平台与测试",
+                "en": "Connected-Vehicle Platforms & Testing"
+              },
+              "tech": [
+                "CAN / UDS",
+                "MQTT",
+                "Kafka",
+                "Spark / Flink",
+                "Linux",
+                "ADAS"
+              ],
+              "desc": {
+                "zh": "目标岗位关键词：车载数据接入、实时/离线处理、数仓、日志分析和功能评测。",
+                "en": "Target-role keywords: vehicle ingestion, stream/batch processing, data warehousing, log analysis and functional evaluation."
+              }
+            }
+          ],
+          "projects": [
+            {
+              "name": "汽车维修知识加工与检索 / Automotive Knowledge Pipeline",
+              "repo": "https://github.com/zhaotianlong79-art/document-to-markdown",
+              "tech": [
+                "Python",
+                "Docling",
+                "SQLite",
+                "YAML",
+                "Streamlit",
+                "BM25 / BGE / RRF",
+                "pytest"
+              ],
+              "desc": {
+                "zh": "个人工程作品：围绕汽车维修资料，构建 PDF、DOCX、HTML、JSON 的结构化加工流程，实现九阶段规则、质量门禁、车型年份过滤、内容版本管理、来源追溯与混合检索；基线版本记录 244 项软件测试、20 份自制资料和 44 个开发评估场景（非真实路测、非独立盲测）。",
+                "en": "Personal engineering project for automotive service information: standardized PDF, DOCX, HTML and JSON; nine-stage rules, quality gates, vehicle-model/year filtering, document versioning, provenance and hybrid retrieval. Baseline: 244 software tests and a development evaluation of 20 synthetic documents across 44 scenarios, not road testing or independent blind evaluation."
+              }
+            },
+            {
+              "name": "视频数据处理工具链 / Video Processing Pipeline",
+              "repo": "https://github.com/zhaotianlong79-art/stickman-video-production",
+              "tech": [
+                "Python",
+                "FFmpeg",
+                "faster-whisper",
+                "Blender",
+                "JSON"
+              ],
+              "desc": {
+                "zh": "以开源项目为基础扩展个人视频生产工具链，组织字幕时间戳、帧序列、渲染产物及编码输出；提供可重复执行的流水线与检查脚本。",
+                "en": "Extended an open-source video production toolkit, organizing caption timestamps, rendered frames, and encoded media in a repeatable pipeline with review scripts."
+              }
+            },
+            {
+              "name": "RAGFlow + Docling 集成 / Knowledge Base Integration",
+              "repo": "https://github.com/zhaotianlong79-art/medical-ragflow-docling",
+              "tech": [
+                "Docker Compose",
+                "RAGFlow",
+                "Docling",
+                "Elasticsearch",
+                "Ollama",
+                "MySQL"
+              ],
+              "desc": {
+                "zh": "集成文档解析、切片、索引、检索与带引用问答；使用 Docker Compose 编排服务，并提供样例 PDF 和 smoke 脚本验证解析与检索链路。",
+                "en": "Integrated document parsing, chunking, indexing, retrieval and cited Q&A. Orchestrated services with Docker Compose and provided a sample PDF and smoke script to verify extraction and retrieval."
+              }
+            },
+            {
+              "name": "OpenChat · LLM 后端服务",
+              "repo": "https://github.com/zhaotianlong79-art/openChat",
+              "tech": [
+                "Python",
+                "FastAPI",
+                "Redis",
+                "SSE",
+                "OpenAI API",
+                "pytest"
+              ],
+              "desc": {
+                "zh": "实现大模型对话 API 原型，接入 FastAPI 路由、Redis 连接检查与 SSE 流式响应相关组件；包含接口服务、日志与测试目录。",
+                "en": "LLM chat API prototype with FastAPI routing, Redis connectivity checks and SSE streaming components; includes service, logging and test modules."
+              }
+            }
+          ]
         },
-        {
-          name: "kopi-ai-agent",
-          repo: "https://github.com/kopiagent/kopi-ai-agent",
-          tech: ["Python", "AI Agent", "MCP"],
-          desc: {
-            zh: "自进化 AI Agent 平台，具备跨平台通信、持续学习、股票分析、媒体生成等能力。支持 Telegram/Discord/Slack 等多平台。",
-            en: "Self-improving AI agent platform with cross-platform communication (Telegram/Discord/Slack), continuous learning, stock intelligence, and media generation capabilities.",
+        "internet": {
+          "label": {
+            "zh": "互联网 / AI 应用与全栈",
+            "en": "Internet · AI & Full Stack"
           },
-          stars: 0,
-        },
-
-
-
-
-        {
-          name: "RAG",
-          repo: "https://github.com/zhaotianlong79-art/RAG",
-          tech: ["Python", "RAG", "Knowledge Base"],
-          desc: {
-            zh: "智能体基本框架，包含知识库（多模态）、检索召回功能。",
-            en: "Agent basic framework with knowledge base (multimodal), retrieval and recall functions.",
+          "title": {
+            "zh": "AI 应用开发 · Python 后端 / 全栈",
+            "en": "AI Applications · Python Backend / Full Stack"
           },
-          stars: 1,
-        },
-        {
-          name: "openChat",
-          repo: "https://github.com/zhaotianlong79-art/openChat",
-          tech: ["Python", "LLM"],
-          desc: {
-            zh: "用 Python 写的调用大模型服务的基本对话功能。",
-            en: "Basic dialogue functionality for calling large model services, written in Python.",
+          "bio": {
+            "zh": "以 Python 后端和 LLM 应用开发为核心，个人项目覆盖知识库检索、模型接口接入、流式响应、Agent 工具调用、文档处理及响应式 Web 页面。关注从需求拆解到测试、集成与部署的完整工程流程。",
+            "en": "Focused on Python backend and LLM application engineering, with personal projects spanning knowledge retrieval, model API integration, streaming, agent tool use, document processing and responsive web interfaces, from requirements through testing and deployment."
           },
-          stars: 1,
-        },
-      ],
+          "skills": [
+            {
+              "title": {
+                "zh": "后端与数据",
+                "en": "Backend & Data"
+              },
+              "tech": [
+                "Python",
+                "FastAPI",
+                "REST API",
+                "Redis",
+                "SQLite",
+                "MySQL",
+                "Pydantic",
+                "SSE"
+              ],
+              "desc": {
+                "zh": "个人项目涵盖 API 路由、数据模型、Redis 连接、关系型数据及流式回复。",
+                "en": "Personal projects include API routing, data models, Redis connectivity, relational data and streaming responses."
+              }
+            },
+            {
+              "title": {
+                "zh": "大模型与 Agent",
+                "en": "LLM & Agents"
+              },
+              "tech": [
+                "RAG",
+                "RAGFlow",
+                "Docling",
+                "Ollama",
+                "Tool Calling",
+                "ReAct",
+                "BM25 / BGE / RRF"
+              ],
+              "desc": {
+                "zh": "实现文档标准化、混合检索、来源定位，实践模型服务集成与 Agent 命令行工具调用。",
+                "en": "Practiced document normalization, hybrid retrieval, provenance, model integration and agent tool invocation."
+              }
+            },
+            {
+              "title": {
+                "zh": "全栈与工程化",
+                "en": "Full Stack & Delivery"
+              },
+              "tech": [
+                "JavaScript",
+                "React",
+                "Tailwind CSS",
+                "Go",
+                "Docker Compose",
+                "Git",
+                "pytest",
+                "GitHub Pages"
+              ],
+              "desc": {
+                "zh": "公开项目展示前端交互、服务容器编排、代码检查、回归测试和静态网站发布。",
+                "en": "Public projects demonstrate UI interactions, container orchestration, code checks, regression tests and static-site deployment."
+              }
+            }
+          ],
+          "targets": [
+            {
+              "title": {
+                "zh": "AI 应用生产化",
+                "en": "Production AI Applications"
+              },
+              "tech": [
+                "LangChain",
+                "LangGraph",
+                "LlamaIndex",
+                "Prompt Engineering",
+                "向量数据库",
+                "Agent 评测"
+              ],
+              "desc": {
+                "zh": "目标岗位关键词：任务编排、RAG 评估、提示词版本管理、模型稳定性和可观测性。",
+                "en": "Target-role keywords: workflow orchestration, RAG evaluation, prompt versioning, model reliability and observability."
+              }
+            },
+            {
+              "title": {
+                "zh": "互联网全栈工程",
+                "en": "Internet Full-Stack Engineering"
+              },
+              "tech": [
+                "TypeScript",
+                "React / Vue",
+                "PostgreSQL",
+                "CI/CD",
+                "消息队列",
+                "接口鉴权"
+              ],
+              "desc": {
+                "zh": "目标岗位关键词：前后端联调、数据建模、权限控制、测试和发布回滚。",
+                "en": "Target-role keywords: frontend/backend integration, data modeling, authorization, testing and release rollback."
+              }
+            }
+          ],
+          "projects": [
+            {
+              "name": "OpenChat · LLM 后端服务",
+              "repo": "https://github.com/zhaotianlong79-art/openChat",
+              "tech": [
+                "Python",
+                "FastAPI",
+                "Redis",
+                "SSE",
+                "OpenAI API",
+                "pytest"
+              ],
+              "desc": {
+                "zh": "实现大模型对话 API 原型，接入 FastAPI 路由、Redis 连接检查与 SSE 流式响应相关组件；包含接口服务、日志与测试目录。",
+                "en": "LLM chat API prototype with FastAPI routing, Redis connectivity checks and SSE streaming components; includes service, logging and test modules."
+              }
+            },
+            {
+              "name": "Tianlong Code · CLI Coding Agent",
+              "repo": "https://github.com/zhaotianlong79-art/tianlong-code",
+              "tech": [
+                "Go",
+                "ReAct",
+                "SSE",
+                "Tool Calling",
+                "OpenAI / Anthropic API"
+              ],
+              "desc": {
+                "zh": "轻量命令行编码智能体，支持双模型接口、流式输出、工具调用与命令执行审批；包含上下文裁剪、超时限制和跨平台 Shell 适配。",
+                "en": "Lightweight coding agent with two model APIs, streaming, tool invocation and shell-command approval; implements context trimming, timeouts and cross-platform shell support."
+              }
+            },
+            {
+              "name": "汽车维修知识加工与检索 / Automotive Knowledge Pipeline",
+              "repo": "https://github.com/zhaotianlong79-art/document-to-markdown",
+              "tech": [
+                "Python",
+                "Docling",
+                "SQLite",
+                "YAML",
+                "Streamlit",
+                "BM25 / BGE / RRF",
+                "pytest"
+              ],
+              "desc": {
+                "zh": "个人工程作品：围绕汽车维修资料，构建 PDF、DOCX、HTML、JSON 的结构化加工流程，实现九阶段规则、质量门禁、车型年份过滤、内容版本管理、来源追溯与混合检索；基线版本记录 244 项软件测试、20 份自制资料和 44 个开发评估场景（非真实路测、非独立盲测）。",
+                "en": "Personal engineering project for automotive service information: standardized PDF, DOCX, HTML and JSON; nine-stage rules, quality gates, vehicle-model/year filtering, document versioning, provenance and hybrid retrieval. Baseline: 244 software tests and a development evaluation of 20 synthetic documents across 44 scenarios, not road testing or independent blind evaluation."
+              }
+            },
+            {
+              "name": "RAGFlow + Docling 集成 / Knowledge Base Integration",
+              "repo": "https://github.com/zhaotianlong79-art/medical-ragflow-docling",
+              "tech": [
+                "Docker Compose",
+                "RAGFlow",
+                "Docling",
+                "Elasticsearch",
+                "Ollama",
+                "MySQL"
+              ],
+              "desc": {
+                "zh": "集成文档解析、切片、索引、检索与带引用问答；使用 Docker Compose 编排服务，并提供样例 PDF 和 smoke 脚本验证解析与检索链路。",
+                "en": "Integrated document parsing, chunking, indexing, retrieval and cited Q&A. Orchestrated services with Docker Compose and provided a sample PDF and smoke script to verify extraction and retrieval."
+              }
+            },
+            {
+              "name": "个人网站 / Personal Portfolio",
+              "repo": "https://github.com/zhaotianlong79-art/zhaotianlong79-art.github.io",
+              "tech": [
+                "React",
+                "JavaScript",
+                "Tailwind CSS",
+                "GitHub Pages"
+              ],
+              "desc": {
+                "zh": "配置驱动的响应式双语个人主页，包含主题切换、方向切换、项目展示及可分享的求职链接，使用 GitHub Pages 发布。",
+                "en": "Configuration-driven responsive bilingual website with themes, career-track switching, project display and shareable resume URLs, deployed through GitHub Pages."
+              }
+            },
+            {
+              "name": "Claude Dev Spec · AI 协作工程规范",
+              "repo": "https://github.com/zhaotianlong79-art/claude-dev-spec",
+              "tech": [
+                "Python",
+                "Git",
+                "Testing",
+                "Code Review"
+              ],
+              "desc": {
+                "zh": "整理 AI 协作开发的文档、编码、测试、提交与验证流程，提供可执行的工程约束与检查规范。",
+                "en": "AI-assisted software delivery specification covering documentation, implementation, testing, commits and verification, with executable guardrails."
+              }
+            }
+          ]
+        }
+      },
 
       footer: {
         text: "Designed & Built by zhaotianlong",
@@ -309,7 +623,7 @@
     }
 
     // 滚动揭示 Hook
-    function useReveal() {
+    function useReveal(direction) {
       useEffect(() => {
         const els = document.querySelectorAll(".reveal");
         const io = new IntersectionObserver((entries) => {
@@ -319,7 +633,7 @@
         }, { threshold: 0.12 });
         els.forEach((el) => io.observe(el));
         return () => io.disconnect();
-      });
+      }, [direction]);
     }
 
     // 鼠标跟随光斑
@@ -463,30 +777,38 @@
     }
 
     // ---------- 1. Hero ----------
-    function Hero({ profile }) {
+    function Hero({ profile, direction, setDirection }) {
       const ref = useRef(null);
       const t = useT();
       useGlow(ref);
       return (
         <header id="top" ref={ref} className="glow relative">
-          <div className="mx-auto max-w-3xl px-6 pt-36 pb-24 sm:pt-44 sm:pb-28">
+          <div className="mx-auto max-w-3xl px-6 pt-24 pb-12 sm:pt-32 sm:pb-16">
             <div className="reveal flex flex-col items-center text-center">
               <div className="relative mb-8 animate-float">
                 <div className={`absolute inset-0 -z-10 rounded-full bg-gradient-to-br ${A.grad} blur-2xl opacity-50`} />
                 <img src={profile.avatar} alt={profile.name}
-                     className="h-32 w-32 rounded-full object-cover ring-1 ring-black/5 dark:ring-white/10 shadow-2xl" />
+                     className="h-24 w-24 sm:h-28 sm:w-28 rounded-full object-cover ring-1 ring-black/5 dark:ring-white/10 shadow-2xl" />
                 <span className={`absolute bottom-2.5 right-2.5 h-4 w-4 rounded-full ${A.dot} ring-4 ring-white dark:ring-zinc-950`}></span>
               </div>
 
+              <div aria-label={t({zh:"求职方向",en:"Career track"})} className="mb-6 grid w-full max-w-xl grid-cols-1 gap-1.5 rounded-2xl border border-zinc-200 dark:border-white/10 bg-zinc-100/80 dark:bg-zinc-900/70 p-1.5 sm:grid-cols-2">
+                {Object.entries(CFG.directions).map(([key,item]) => (
+                  <button type="button" key={key} onClick={() => setDirection(key)} aria-pressed={direction === key}
+                    className={`rounded-xl px-3 py-3 text-sm font-semibold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500 ${direction === key ? "bg-white dark:bg-zinc-800 text-indigo-700 dark:text-indigo-300 shadow-sm" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"}`}>
+                    {t(item.label)}
+                  </button>
+                ))}
+              </div>
               <p className={`mb-4 inline-flex items-center gap-1.5 rounded-full border border-zinc-200 dark:border-white/10 bg-white/60 dark:bg-white/5 px-3.5 py-1.5 text-xs font-medium ${A.text} backdrop-blur`}>
                 <span className={`h-1.5 w-1.5 rounded-full ${A.dot} animate-pulse`} /> {t(profile.title)}
               </p>
 
-              <h1 className="text-6xl sm:text-7xl font-bold tracking-tightest leading-[1.05]">
+              <h1 className="text-4xl sm:text-6xl font-bold tracking-tightest leading-[1.05]">
                 <span className="text-gradient">{profile.name}</span>
               </h1>
 
-              <p className="mt-6 max-w-xl text-xl leading-relaxed text-zinc-500 dark:text-zinc-400">
+              <p className="mt-5 max-w-xl text-base sm:text-lg leading-relaxed text-zinc-500 dark:text-zinc-400">
                 {t(profile.bio)}
               </p>
 
@@ -515,6 +837,32 @@
           {kicker && <p className={`mb-1 text-sm font-semibold ${A.text}`}>{kicker}</p>}
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tightest text-gradient">{children}</h2>
         </div>
+      );
+    }
+
+    // ---------- Skills & Target-role keywords ----------
+    function SkillGroups({groups, target = false}) {
+      const t = useT();
+      const tagLabels = { "图像 / 视频":"Images / Video", "LiDAR 点云":"LiDAR Point Clouds", "数据清洗":"Data Cleaning", "时空对齐":"Spatiotemporal Alignment", "数据质检":"Data QA", "向量数据库":"Vector Databases", "Agent 评测":"Agent Evaluation", "消息队列":"Message Queues", "接口鉴权":"API Authorization" };
+      const title = target
+        ? {zh:"目标岗位技术方向",en:"Target-role Technology Areas"}
+        : {zh:"项目技术能力",en:"Project-backed Technical Skills"};
+      return (
+        <section className="mx-auto max-w-3xl px-6 py-10 sm:py-14">
+          <div className="reveal mb-6">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">{t(title)}</h2>
+            {target && <p className="mt-2 text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">{t({zh:"根据招聘岗位整理的方向关键词，仅表示求职目标，不声明已掌握或具备生产项目经验。",en:"Keywords from job descriptions indicate target areas, not claimed proficiency or production experience."})}</p>}
+          </div>
+          <div className="grid gap-3">
+            {groups.map((g,i) => (
+              <article key={i} className="reveal rounded-2xl border border-zinc-200/80 dark:border-white/10 bg-white/70 dark:bg-white/5 p-5 sm:p-6">
+                <h3 className="font-semibold text-zinc-900 dark:text-white">{t(g.title)}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{t(g.desc)}</p>
+                <div className="mt-3 flex flex-wrap gap-2">{g.tech.map(tag => <span key={tag} className="rounded-md bg-zinc-100 dark:bg-zinc-800 px-2.5 py-1 text-xs font-medium text-zinc-700 dark:text-zinc-300">{t({zh:tag,en:tagLabels[tag] || tag})}</span>)}</div>
+              </article>
+            ))}
+          </div>
+        </section>
       );
     }
 
@@ -578,7 +926,7 @@
     function Projects({ projects }) {
       const ui = useUI();
       return (
-        <section className="mx-auto max-w-3xl px-6 py-20 sm:py-28">
+        <section className="mx-auto max-w-3xl px-6 py-12 sm:py-16">
           <SectionTitle icon="Code2" kicker={ui.workKicker}>{ui.work}</SectionTitle>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             {projects.map((p, i) => <ProjectCard key={p.name} p={p} index={i} />)}
@@ -617,7 +965,19 @@
       const [mode, setMode] = useState(getStored("theme-mode", CFG.layout.theme || "system"));
       // 语言：zh | en
       const [lang, setLang] = useState(getStored("lang", CFG.layout.lang || "zh"));
-      useReveal();
+      const [direction, setDirection] = useState(() => {
+        const value = new URLSearchParams(window.location.search).get("direction");
+        return value === "internet" || value === "vehicle" ? value : "vehicle";
+      });
+      const track = CFG.directions[direction];
+      useReveal(direction);
+
+      useEffect(() => {
+        const url = new URL(window.location.href);
+        url.searchParams.set("direction", direction);
+        try { window.history.replaceState(null, "", url); } catch (e) {}
+        document.title = (track.title[lang] || track.title.zh) + " · " + CFG.profile.name;
+      }, [direction, lang]);
 
       // 计算并应用实际主题（system 时跟随操作系统，并监听变化）
       useEffect(() => {
@@ -647,15 +1007,17 @@
             <ScrollProgress />
             <Nav name={CFG.profile.name} mode={mode} setMode={setMode} lang={lang} setLang={setLang} />
 
-            <Hero profile={CFG.profile} />
+            <Hero profile={{...CFG.profile, title:track.title, bio:track.bio}} direction={direction} setDirection={setDirection} />
 
             <main>
               {CFG.layout.showExperience && CFG.experiences?.length > 0 && (
                 <Experience experiences={CFG.experiences} />
               )}
-              {CFG.layout.showProjects && CFG.projects?.length > 0 && (
-                <Projects projects={CFG.projects} />
+              <SkillGroups key={direction + "-skills"} groups={track.skills} />
+              {CFG.layout.showProjects && track.projects.length > 0 && (
+                <Projects key={direction + "-projects"} projects={track.projects} />
               )}
+              <SkillGroups key={direction + "-targets"} groups={track.targets} target />
               {CFG.layout.showAwards && CFG.awards?.length > 0 && (
                 <Awards awards={CFG.awards} />
               )}

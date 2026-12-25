@@ -2,12 +2,13 @@
 
 **在线访问：** [https://zhaotianlong79-art.github.io/](https://zhaotianlong79-art.github.io/)
 
-一个极简、高级、完全响应式的个人主页。**纯前端、零构建依赖**，所有内容由顶部一份中心化配置驱动。
+双方向求职简历与项目主页，支持中英文、深浅主题及响应式布局。**纯前端、零构建依赖**，所有内容由顶部一份中心化配置驱动。
 
 > 技术栈：React 18 + Tailwind CSS + Lucide 图标（均通过 CDN 引入），动效采用流畅的 CSS Transition + IntersectionObserver 滚动揭示。
 
 ## ✨ 特性
 
+- **求职方向**： [智能网联汽车数据处理](https://zhaotianlong79-art.github.io/?direction=vehicle) · [AI 应用开发 / 全栈](https://zhaotianlong79-art.github.io/?direction=internet)；切换时同步 URL，便于针对不同 JD 投递。
 - 🎯 **配置驱动**：改 `window.SITE_CONFIG` 一处，整站内容/排版即变，无需碰组件代码。
 - 🌗 **暗黑/明亮主题**：由 `layout.theme` 控制默认值，右上角按钮可一键切换。
 - 🧩 **模块开关**：`showExperience` / `showProjects` 为 `false` 时对应模块自动不渲染。
@@ -42,7 +43,7 @@ python3 -m http.server 8000
 | `layout.theme` | `"dark"` 或 `"light"`，页面初始主题 |
 | `layout.accent` | 主题强调色：`indigo / emerald / rose / sky / amber` |
 | `experiences[]` | 时间轴条目：`{ time, role, company, desc }` |
-| `projects[]` | 项目卡片：`{ name, repo, tech: [], desc, stars }`（`stars` 可省略） |
+| `directions.vehicle / directions.internet` | 每个方向的标题、摘要、项目技术能力、目标岗位关键词及项目卡片；目标关键词不表示已掌握。 |
 
 > 配置即 JSON 结构，可轻松外置为独立的 `config.js` / `config.json`。
 
